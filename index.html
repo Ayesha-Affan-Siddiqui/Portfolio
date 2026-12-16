@@ -1772,6 +1772,331 @@ html.has-cursor,html.has-cursor *{cursor:none!important}
     height: 42px !important;
   }
 }
+/* ===== MOBILE OVERRIDE (HIGH SPECIFICITY) ===== */
+@media (max-width: 900px) {
+  html,
+  body {
+    width: 100% !important;
+    max-width: 100vw !important;
+    overflow-x: hidden !important;
+  }
+
+  /* Stop hero from stretching to 130vh or flying apart on scroll */
+  .hero-wrap {
+    height: auto !important;
+    min-height: 0 !important;
+  }
+
+  .hero {
+    position: relative !important;
+    top: auto !important;
+    height: auto !important;
+    min-height: 88svh !important;
+    padding: 92px 20px 44px !important;
+    justify-content: space-between !important;
+  }
+
+  .hero-kicker {
+    opacity: 1 !important;
+    font-size: 10px !important;
+    letter-spacing: 1.5px !important;
+    line-height: 1.5 !important;
+    margin-bottom: 20px !important;
+  }
+
+  .hero h1 {
+    font-size: clamp(42px, 13.5vw, 68px) !important;
+    line-height: 0.92 !important;
+    letter-spacing: -0.04em !important;
+    transform: none !important;
+    opacity: 1 !important;
+  }
+
+  .hero h1 > span {
+    display: block !important;
+    opacity: 1 !important;
+    transform: none !important;
+    translate: 0 0 !important;
+  }
+
+  .hero h1 .serif {
+    letter-spacing: -0.02em !important;
+    line-height: 1.08 !important;
+    padding-bottom: 0.12em !important;
+    margin-bottom: 0 !important;
+  }
+
+  .hero-orbit {
+    width: 210px !important;
+    right: -65px !important;
+    top: 16% !important;
+    opacity: 0.35 !important;
+    transform: none !important;
+  }
+
+  .hero-bottom {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 16px !important;
+    margin-top: 28px !important;
+    opacity: 1 !important;
+  }
+
+  .hero-bottom p {
+    font-size: 15px !important;
+    line-height: 1.65 !important;
+    max-width: 100% !important;
+  }
+
+  /* Prevent stacked sheets from overlapping headings awkwardly */
+  .sheet {
+    border-radius: 24px 24px 0 0 !important;
+    margin-top: -16px !important;
+  }
+
+  .section-pad {
+    padding: 60px 18px !important;
+  }
+
+  .section-top {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 10px !important;
+    margin-bottom: 28px !important;
+  }
+
+  .section-title,
+  .about-copy h2,
+  .contact h2 {
+    font-size: clamp(34px, 10.5vw, 52px) !important;
+    line-height: 0.96 !important;
+    letter-spacing: -0.035em !important;
+  }
+
+  /* Word-mask headings: keep visible even if observer fires late */
+  .w {
+    padding-bottom: 0.15em !important;
+    margin-bottom: -0.1em !important;
+  }
+  .w > span {
+    transform: none !important;
+  }
+
+  /* About section */
+  .about-grid {
+    grid-template-columns: 1fr !important;
+    gap: 24px !important;
+  }
+  .about-image {
+    order: -1 !important;
+    min-height: 260px !important;
+    border-radius: 28px 28px 12px 12px !important;
+  }
+  .about-copy p {
+    font-size: 15px !important;
+    line-height: 1.75 !important;
+  }
+
+  /* Cards grids: single column on small phones for easy reading */
+  .skills-grid,
+  .dashboard-grid,
+  .friends-grid,
+  .facts-grid {
+    grid-template-columns: 1fr !important;
+    gap: 12px !important;
+  }
+
+  .skill,
+  .dash-card,
+  .friend {
+    min-height: auto !important;
+    padding: 20px !important;
+    animation: none !important;
+  }
+
+  .fact {
+    height: 190px !important;
+  }
+  .fact-emoji {
+    animation: none !important;
+    font-size: 42px !important;
+  }
+
+  /* Goals */
+  .goal {
+    grid-template-columns: 1fr !important;
+    gap: 12px !important;
+    padding: 20px !important;
+  }
+
+  /* Universe */
+  .universe-grid {
+    grid-template-columns: 1fr !important;
+    gap: 32px !important;
+  }
+  .u-stage {
+    width: 100% !important;
+    max-width: 300px !important;
+  }
+  .sun {
+    font-size: 16px !important;
+  }
+  .planet {
+    width: 30px !important;
+    height: 30px !important;
+    margin: -15px 0 0 -15px !important;
+    font-size: 14px !important;
+  }
+
+  /* Projects & Sports: force vertical/2-col grid instead of wide horizontal strip */
+  .hscroll,
+  .hsticky {
+    height: auto !important;
+    position: static !important;
+    overflow: visible !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  [data-htrack] {
+    display: grid !important;
+    width: 100% !important;
+    transform: none !important;
+  }
+
+  .project-list {
+    grid-template-columns: 1fr !important;
+    gap: 14px !important;
+  }
+
+  .project-card {
+    width: 100% !important;
+    min-height: auto !important;
+    grid-template-columns: 52px 1fr !important;
+    gap: 14px !important;
+    padding: 18px !important;
+    animation: none !important;
+  }
+
+  .project-icon {
+    width: 48px !important;
+    height: 48px !important;
+    font-size: 22px !important;
+    animation: none !important;
+  }
+
+  .project-card h3 {
+    font-size: 22px !important;
+    letter-spacing: -0.02em !important;
+  }
+
+  .sport-block {
+    margin-bottom: 42px !important;
+  }
+
+  .sport-heading {
+    flex-wrap: wrap !important;
+    gap: 8px !important;
+    padding-bottom: 14px !important;
+    margin-bottom: 16px !important;
+  }
+
+  .sport-heading h3 {
+    font-size: clamp(28px, 8.5vw, 42px) !important;
+    letter-spacing: -0.03em !important;
+  }
+
+  .sport-track,
+  .sport-track.f1-track,
+  .sport-track.football-track {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 10px !important;
+  }
+
+  .sport-player {
+    width: 100% !important;
+    min-height: 215px !important;
+    padding: 14px !important;
+  }
+
+  .player-photo {
+    top: 34px !important;
+    left: 14% !important;
+    width: 72% !important;
+    height: 48% !important;
+  }
+
+  .sport-player h4 {
+    font-size: 16px !important;
+    letter-spacing: -0.02em !important;
+  }
+
+  /* Drive section: prevent giant overlapping cards & squished text */
+  .drive {
+    height: 150vh !important;
+  }
+  .drive-stage {
+    height: 100svh !important;
+  }
+  .drive-label {
+    top: 20px !important;
+    left: 18px !important;
+    right: 18px !important;
+    font-size: 9px !important;
+    letter-spacing: 1.5px !important;
+  }
+  .drive-title {
+    font-size: clamp(32px, 10vw, 52px) !important;
+    line-height: 0.95 !important;
+    letter-spacing: -0.03em !important;
+    white-space: normal !important;
+    padding: 0 16px !important;
+  }
+  .drive-card {
+    width: 38vw !important;
+    max-width: 145px !important;
+    aspect-ratio: auto !important;
+    min-height: 96px !important;
+    padding: 12px !important;
+  }
+  .drive-card.one {
+    left: 14px !important;
+    top: 15% !important;
+  }
+  .drive-card.two {
+    right: 14px !important;
+    bottom: 13% !important;
+  }
+  .drive-card strong {
+    font-size: 15px !important;
+    letter-spacing: -0.02em !important;
+  }
+
+  /* Contact & Footer */
+  .contact {
+    padding: 76px 18px !important;
+  }
+  .contact-button {
+    padding: 14px 22px !important;
+    font-size: 11px !important;
+  }
+  footer {
+    padding: 24px 18px !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 10px !important;
+  }
+
+  /* Hide desktop-only overlays */
+  #dots,
+  #glow,
+  .cursor-outer,
+  .cursor-inner,
+  #cur-dot,
+  #cur-ring {
+    display: none !important;
+  }
+}
 </style>
 </head>
 
@@ -2561,6 +2886,23 @@ document.querySelectorAll("a, button, .project-card, .sport-card").forEach(el =>
 
   window.addEventListener("resize", syncMobileTracks, { passive: true });
   syncMobileTracks();
+})();
+</script>
+<script>
+(function () {
+  function cleanMobileLayout() {
+    if (window.innerWidth > 900) return;
+
+    document.querySelectorAll(".hero h1, .hero h1 > span, .hero-kicker, .hero-orbit, [data-htrack]").forEach((el) => {
+      el.style.transform = "none";
+      el.style.translate = "0 0";
+      el.style.opacity = "1";
+    });
+  }
+
+  window.addEventListener("scroll", cleanMobileLayout, { passive: true });
+  window.addEventListener("resize", cleanMobileLayout, { passive: true });
+  cleanMobileLayout();
 })();
 </script>
 </body>
